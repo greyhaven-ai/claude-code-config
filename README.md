@@ -306,6 +306,7 @@ MIT © Grey Haven Studio
 - **GitHub**: https://github.com/greyhaven-ai/grey-haven-claude-code-config
 - **npm**: https://www.npmjs.com/package/@greyhaven/claude-code-config
 - **Issues**: https://github.com/greyhaven-ai/grey-haven-claude-code-config/issues
+- **Related**: [awesome-claude-code-hooks](https://github.com/loqimean/awesome-claude-code-hooks) - a curated list of Claude Code hooks
 
 ---
 
